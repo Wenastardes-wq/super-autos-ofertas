@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-rockwell: "Rockwell", serif;
+  --font-ugly1: "Comic Sans MS", "Comic Sans", cursive;
+  --font-ugly2: "Impact", sans-serif;
+  --font-ugly3: "Courier New", Courier, monospace;
+  --font-ugly4: "Times New Roman", Times, serif;
+}
+
+body {
+  @apply bg-white text-slate-800 font-rockwell m-0 p-0 overflow-x-hidden;
+}
+
+.blink {
+  animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
+}
+
+.caja1 {
+  @apply border border-blue-200 bg-sky-50 p-4 rounded-lg shadow-sm;
+}
+
+.div2 {
+  @apply bg-blue-50 border border-blue-200 p-4 rounded-lg;
+}
+
+.cosa {
+  @apply text-3xl font-bold text-blue-900;
+}
+
+.boton-feo {
+  @apply bg-blue-600 text-white font-bold py-2 px-6 rounded-md hover:bg-blue-700 transition-colors border-2 border-transparent shadow-md;
+}
+
+.img-estirada {
+  @apply w-full h-auto object-cover rounded-lg;
+}
